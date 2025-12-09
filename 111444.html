@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша история</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #fff9fb 0%, #f8f7ff 100%);
+            color: #5d4037;
+            min-height: 100vh;
+        }
+
+        /* Контейнер на всю страницу */
+        .site-container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ЛЕВАЯ ПАНЕЛЬ - ТЕКСТ */
+        .text-sidebar {
+            width: 35%; /* Ширина левой панели */
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            box-shadow: 5px 0 20px rgba(0,0,0,0.05);
+            overflow-y: auto; /* Скролл если текст длинный */
+            position: sticky;
+            top: 0;
+            height: 100vh;
+        }
+
+        /* ПРАВАЯ ПАНЕЛЬ - ФОТО */
+        .photo-sidebar {
+            flex: 1; /* Занимает оставшееся пространство */
+            padding: 40px;
+            background: #f9f7f7;
+            overflow-y: auto;
+            height: 100vh;
+        }
+
+        /* Стили для текста */
+        .memory-text {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #ff9800;
+            font-size: 24px;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffccd5;
+        }
+
+        .date {
+            color: #9575cd;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* Стили для фото */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .photo-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-caption {
+            padding: 15px;
+            font-size: 16px;
+            color: #666;
+            text-align: center;
+        }
+
+        /* Мобильная версия */
+        @media (max-width: 768px) {
+            .site-container {
+                flex-direction: column;
+            }
+            
+            .text-sidebar {
+                width: 100%;
+                height: auto;
+                max-height: 50vh;
+                position: relative;
+            }
+            
+            .photo-sidebar {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="site-container">
+        <!-- ЛЕВАЯ ПАНЕЛЬ - ВЕСЬ ТЕКСТ -->
+        <div class="text-sidebar">
+            <div class="memory-text">
+                <h1>📖 Наша история</h1>
+                
+                <h2>Первая встреча</h2>
+                <div class="date">15 мая 2023 года</div>
+                <p>Помню тот день, когда мы впервые встретились. Ты была в том самом синем платье, которое до сих пор мое любимое...</p>
+                
+                <h2>Первое свидание</h2>
+                <div class="date">20 мая 2023 года</div>
+                <p>Мы пошли в маленькое итальянское кафе. Ты заказала лазанью, а я - пасту. Мы разговаривали три часа, и казалось, что прошло всего три минуты...</p>
+                
+                <h2>Наш первый отпуск</h2>
+                <div class="date">10-17 июля 2023 года</div>
+                <p>Море, солнце, песок и ты... Это были самые счастливые семь дней в моей жизни. Мы плавали до самого заката, а вечером гуляли по набережной, держась за руки...</p>
+                
+                <h2>Значимые моменты</h2>
+                <div class="date">Разные дни</div>
+                <p>Каждый день с тобой - это маленькое чудо. Помню, как мы вместе готовили ужин и чуть не сожгли кухню. Помню, как смотрели фильмы под одним одеялом. Помню твою улыбку по утрам...</p>
+                
+                <!-- Можно добавить больше текста -->
+                <h2>Наши планы</h2>
+                <p>Я мечтаю о нашем будущем вместе. Хочу, чтобы мы путешествовали, открывали новые места, смеялись и любили друг друга каждый день...</p>
+            </div>
+        </div>
+        
+        <!-- ПРАВАЯ ПАНЕЛЬ - ВСЕ ФОТО -->
+        <div class="photo-sidebar">
+            <h2 style="color: #e91e63; text-align: center;">📸 Наши фотографии</h2>
+            
+            <div class="photo-gallery">
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/FFC0CB/FFFFFF?text=Первое+свидание" alt="Первое свидание">
+                    <div class="photo-caption">Наше первое свидание</div>
+                </div>
+                
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/87CEEB/FFFFFF?text=На+море" alt="На море">
+                    <div class="photo-caption">Отпуск на море</div>
+                </div>
+                
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/98FB98/FFFFFF?text=День+рождения" alt="День рождения">
+                    <div class="photo-caption">Твой день рождения</div>
+                </div>
+                
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/FFD700/FFFFFF?text=Зимний+вечер" alt="Зимний вечер">
+                    <div class="photo-caption">Зимний вечер вместе</div>
+                </div>
+                
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/E6E6FA/FFFFFF?text=Прогулка+в+парке" alt="Прогулка">
+                    <div class="photo-caption">Прогулка в парке</div>
+                </div>
+                
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/400x300/FFB6C1/FFFFFF?text=Домашний+вечер" alt="Домашний вечер">
+                    <div class="photo-caption">Уютный домашний вечер</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
